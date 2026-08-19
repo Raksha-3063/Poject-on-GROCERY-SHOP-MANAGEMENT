@@ -35,7 +35,7 @@ FOLLOW THE FOLLOWING STEPS TO ACCESS THE PROGRAM:-
     Username and password for accessing the Admin rights are ADMIN and 1234 respectively.
     NOTE: Username and password both are case sensitive
     
-That's it. You are done. Thanks for accessing my program.
+
 
 # Some Screenshots
 - Main Page
